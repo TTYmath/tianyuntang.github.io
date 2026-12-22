@@ -19,11 +19,24 @@
             color: #666;
         }
         .profile-img {
-            width: 200px; /* Adjust the width as needed */
-            height: auto; /* Maintain aspect ratio */
-            border-radius: 50%; /* Optional: make it a circle */
+            float: right;
+            width: 192px;
+            height: auto;
+            margin: 0.3em 0 0.75em 1.5em;
+            border-radius: 6px;
         }
-        /* Add more CSS styles as needed */
+        @media (max-width: 580px) {
+            .profile-img {
+                float: none;
+                display: block;
+                width: 160px;
+                max-width: 100%;
+                margin: 0 auto 1em;
+            }
+        }
+        #preprints + ul li + li {
+            margin-top: 0.5em;
+        }
     </style>
 </head>
 <body>
@@ -33,7 +46,8 @@
     
     <section id="about">
         <h2>About Me</h2>
-        <p>I am currently a William H. Kruskal Instructor in the Committee in Computational and Applied Mathematics at the University of Chicago mentored by Prof. Yuehaw Khoo and Prof. Lek-Heng Lim. 
+        <p><img class="profile-img" src="life_photo3.jpeg" alt="Tianyun Tang at a canyon overlook" width="1024" height="768">
+            I am currently a William H. Kruskal Instructor in the Committee in Computational and Applied Mathematics at the University of Chicago mentored by Prof. Yuehaw Khoo and Prof. Lek-Heng Lim.
             I worked as a research fellow at Institute of Operations Research and Analytics (IORA) in National University of Singapore (NUS) from 2024 to 2025. 
             I obtained my Ph.D. degree in 2024 from the Department of Mathematics, NUS under the supervision of Prof. Kim-Chuan Toh. 
             Back in 2020, I received my B.S. degree from the School of Mathematical Sciences, University of Science and Technology of China.</p>
@@ -61,9 +75,21 @@ low-rank optimization, and Riemannian optimization.</li>
         <a href="https://scholar.google.com/citations?hl=en&user=26iHetMAAAAJ&view_op=list_works&sortby=pubdate" target="_blank">Google Scholar</a>
         </p> 
 
-        <h2>Preprints</h2>
+        <h2 id="preprints">Preprints</h2>
 
-        <ul>    
+        <ul>
+        <li>
+        <a href="https://arxiv.org/abs/2612.27844" target="_blank">Semidefinite programming is almost always polynomial time</a>,
+        <b>Tianyun Tang</b> and Lek-Heng Lim, 2026.
+        </li>
+        <li>
+        <a href="https://arxiv.org/abs/2612.17227" target="_blank">The numerical optimizer's ADAM</a>,
+        Lek-Heng Lim, Xinran Liu and <b>Tianyun Tang</b>, 2026.
+        </li>
+        <li>
+        <a href="https://arxiv.org/abs/2611.37748" target="_blank">Quadratic programming on the Stiefel, Grassmann, and flag manifolds in polynomial time</a>,
+        <b>Tianyun Tang</b>, Yuehaw Khoo, Zehua Lai and Lek-Heng Lim, 2026.
+        </li>
         <li>
         <a href="https://arxiv.org/pdf/2607.09423" target="_blank">
         Convex Relaxations for the Optimization of Markov Processes
